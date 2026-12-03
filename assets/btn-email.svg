@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 196 60" width="196" height="60" role="img" aria-label="Email me link"><title>Email me link</title><defs><clipPath id="clip"><rect width="196" height="60" rx="30"/></clipPath><path id="f45" d="M88 0V730H526V621H211V431H491V323H211V109H526V0Z"/><path id="f6d" d="M52 0V550H154V476H175L158 458Q158 504 184.0 532.0Q210 560 251 560Q295 560 319.5 524.0Q344 488 344 427L322 476H356L343 458Q343 504 369.0 532.0Q395 560 438 560Q489 560 519.0 522.0Q549 484 549 419V0H439V414Q439 441 427.0 456.5Q415 472 392 472Q370 472 357.5 457.0Q345 442 345 414V0H255V414Q255 442 243.0 457.0Q231 472 208 472Q185 472 173.5 457.0Q162 442 162 414V0Z"/><path id="f61" d="M239 -10Q154 -10 105.0 35.0Q56 80 56 156Q56 237 110.0 281.0Q164 325 263 325H400V372Q400 412 374.0 434.5Q348 457 303 457Q262 457 235.0 439.0Q208 421 203 390H81Q90 468 151.0 514.0Q212 560 307 560Q408 560 466.5 509.5Q525 459 525 373V0H404V96H384L404 123Q404 62 359.0 26.0Q314 -10 239 -10ZM280 84Q333 84 366.5 111.0Q400 138 400 181V248H265Q227 248 204.0 226.0Q181 204 181 168Q181 129 207.5 106.5Q234 84 280 84Z"/><path id="f69" d="M76 0V114H268V437H101V550H388V114H558V0ZM318 642Q280 642 258.0 661.5Q236 681 236 714Q236 747 258.0 766.5Q280 786 318 786Q356 786 378.0 766.5Q400 747 400 714Q400 681 378.0 661.5Q356 642 318 642Z"/><path id="f6c" d="M384 0Q330 0 289.5 22.0Q249 44 226.0 84.5Q203 125 203 178V617H27V730H328V178Q328 148 345.5 130.5Q363 113 393 113H559V0Z"/><path id="f65" d="M301 -10Q231 -10 179.0 17.0Q127 44 98.5 92.5Q70 141 70 206V344Q70 409 98.5 457.5Q127 506 179.0 533.0Q231 560 301 560Q370 560 421.5 533.0Q473 506 501.5 457.5Q530 409 530 344V245H191V206Q191 148 219.0 118.5Q247 89 302 89Q344 89 370.0 103.5Q396 118 403 146H526Q512 75 450.5 32.5Q389 -10 301 -10ZM409 315V345Q409 402 382.0 432.5Q355 463 301 463Q247 463 219.0 432.0Q191 401 191 344V323L418 325Z"/></defs><style>
+text{font-family:'Fraunces',Georgia,serif}
+.b8{font-family:'Bricolage',sans-serif;font-weight:800}
+.b7{font-family:'Bricolage',sans-serif;font-weight:700}
+.f4{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400}
+.f6{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:600}
+.m5{font-family:'JBMono',monospace;font-weight:500}
+.m7{font-family:'JBMono',monospace;font-weight:700}
+.fb{transform-box:fill-box;transform-origin:center}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes dl{0%{stroke-dashoffset:1}12%{stroke-dashoffset:0}86%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes ripple{0%{transform:scale(1);opacity:.65}100%{transform:scale(2.3);opacity:0}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+@keyframes nudgex{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g clip-path="url(#clip)"><rect x="1.5" y="1.5" width="193" height="57" rx="28.5" fill="#14100D" stroke="#F5A524" stroke-width="3"/><g fill="#F5ECDC"><g transform="translate(28.00,37.00) scale(0.02000,-0.02000)"><use href="#f45" x="0"/><use href="#f6d" x="600"/><use href="#f61" x="1200"/><use href="#f69" x="1800"/><use href="#f6c" x="2400"/><use href="#f6d" x="3600"/><use href="#f65" x="4200"/></g></g><circle cx="162" cy="30" r="15" fill="#F5A524"/><g transform="translate(162,30)"><g style="animation:nudgex 1.8s ease-in-out infinite"><path d="M-6 0H6M1 -5L6 0L1 5" stroke="#14100D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></g></g></svg>
